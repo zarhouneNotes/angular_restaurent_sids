@@ -1,0 +1,9 @@
+<nav class="navbar navbar-light bg-light p-4">
+    <span class="navbar-brand">EL Houssine Zarhoune</span>
+    <a routerLink="/cart" class="text-decoration-none">
+      <i class="bi bi-cart fs-4 position-relative">
+        <span *ngIf="getCartItemCount() > 0" class="badge bg-danger position-absolute top-0 start-100 translate-middle">{{ getCartItemCount() }}</span>
+      </i>
+    </a>
+  </nav>
+  

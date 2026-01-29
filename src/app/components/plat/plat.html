@@ -1,0 +1,22 @@
+<div class="container mt-4">
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-md-3" *ngFor="let recipe of recipes">
+      <a [routerLink]="['/recipe', recipe.id]" class="text-decoration-none text-dark">
+        <div class="card h-100">
+          <img
+          style="aspect-ratio: 16/9;"
+            [src]="recipe.photo"
+            class="card-img-top fixed-ratio-img"
+            alt="{{ recipe.name }}"
+          />
+
+          <div class="card-body text-center">
+            <h6 class="card-title">{{ recipe.name }}</h6>
+            <p class="fw-bold mb-0">${{ recipe.price }}</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+<router-outlet></router-outlet>
